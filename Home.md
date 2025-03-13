@@ -1,5 +1,5 @@
 Welcome to the UAIC Investment wiki!!
-# Project Description
+## Project Description
 
 **Problem:** The University of Auckland Investment Club (UAIC) wants a way to simplify their admin process like membership payments and event signups, as well as providing new features like a live or as close to live view of the New Zealand and Australian stock exchanges NZX50/ASX200 (to be decided) and an interface to view the club's own investment portfolio.
 
