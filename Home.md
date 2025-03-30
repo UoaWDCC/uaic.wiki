@@ -21,13 +21,13 @@ Ezekiel is responsible for keeping in contact with them.
 
 ## Team!
 
-* **Project Manager:** Ezekiel Ko
-* **Technical Lead:** Jerry Nguyen 
-* **Designer:** 
-* **Developer:** 
-* **Developer:** 
-* **Developer:** 
-* **Developer:** 
-* **Developer:** 
-* **Developer:** 
-* **Developer:** 
+* **Project Manager 💼:** Ezekiel Ko
+* **Technical Lead 🧠 👨‍💻:** Jerry Nguyen 
+* **Designer & Developer 🎨 🖥️:** Angelica Huang
+* **Developer 🖥️:** Evan Au
+* **Developer 🖥️:** Andre Camerino
+* **Developer 🖥️:** Nicholas Garcia-Scholtz
+* **Developer 🖥️:** Paige Phan
+* **Developer 🖥️:** Sam Richell-Smith
+* **Developer 🖥️:** Nathan Turley
+* **Developer 🖥️:** Jesse Wanghan
