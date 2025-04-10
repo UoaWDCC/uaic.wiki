@@ -2,11 +2,11 @@
 ### Semester 1
 * Week 2: Projects Launch Night
 * Week 4-5: Projects Teams Begins
-* Week 10: **Milestone 1 meeting** 
+* Week 10: **Milestone 1 meeting**: Client
 
 ### Semester 2
-* Week 4: Milestone 2 meeting
-* Week 10/11: Milestone 3 meeting
+* Week 4: Milestone 2 meeting: Projects
+* Week 10/11: Milestone 3 meeting: Client
 * Week 12/13: Project Celebration Evening
 
 
