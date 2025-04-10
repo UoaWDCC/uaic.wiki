@@ -4,7 +4,7 @@
 -------------------------|--------------
 | I want to see what branch I’m currently on and other branches on my local machine| `git branch`|
 | I want to go to a different branch | `git checkout [branch name]` |
-| I want to make a new branch from the current branch and go to it | `git checkout -b [new-branch-name]` |
+| I want to make a new branch from the current branch and go to it | `git checkout -b [new-branch-name]` | 
 | I want to see what changes I have made and in what files. Green✅: file(s) are staged, Red🔴: file(s) are edited AND unstaged | `git status` |
 | I want to add an individual file I changed to staging | `git add [filename]` |
 | I want to add all the files I have changed to staging | `git add .` **Note: doing `git add .` while on one directory only affects the files in that directory and down its file tree. It doesn’t affect files in sibling directories** |
@@ -24,7 +24,7 @@ Alternatively, you can:
 * Check you are on the main branch using `git status` or `git branch`
     * If you are not in the main branch, do `git checkout main`
 * Pull the latest version of the repo with `git pull`
-* Make a new branch using `git checkout -b new-branch-name`, choose a branch name that describes what you are doing
+* Make a new branch using `git checkout -b new-branch-name`, name branch INV-<task_number>/what-is-being-done
 * The command above will also move you to the new branch, but you can double check by doing `git branch`
 * Once you make your changes, see your changes with `git status`, stage your files with `git add [filename]` or `git add .` if you want to add everything, and then finally write a commit message and commit them using `git commit -m "commit message here in double quotes"`
 * check you are not on the main branch (and are in your branch) by doing `git branch`.
