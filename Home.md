@@ -10,7 +10,7 @@ Welcome to the UAIC Investment wiki!!
 | Brand new website including design | Full tech stack tehe :p |
 | An investment tracker that tracks the 30k portfolio - publicly available | Full-Stack |
 | Provide a near-live update of the current NZX/ASX stock market | Full-Stack |
-| Display bulletin to show articles which should be publicly available and handled through a Content Management System (CMS) | Firebase, FireCMS |
+| Display bulletin to show articles which should be publicly available and handled through a Content Management System (CMS) | PayloadCMS |
 |Membership sign-up and payment - This is a yearly thing so the membership database needs to be cleared yearly|Authentication/Authorisation, Stripe|
 |Students can sign up for events publicly, and view competitions publicly but you need to be a member to join competitions|Authentication/Authorisation|
 
