@@ -17,9 +17,9 @@ Welcome to the UAIC Investment wiki!!
 ## Client
 
 Our client is Gavin, the education director of the University of Auckland Investment Club. \
-Ezekiel is responsible for keeping in contact with them.
+In 2025, Ezekiel was responsible for keeping in contact with them. In 2026, Andre is responsible for keeping in contact with them.
 
-## Team!
+## 2025 Team!
 
 * **Project Manager 💼:** Ezekiel Ko
 * **Technical Lead 🧠 👨‍💻:** Jerry Nguyen
@@ -31,3 +31,7 @@ Ezekiel is responsible for keeping in contact with them.
 * **Developer 🖥️:** Sam Richell-Smith
 * **Developer 🖥️:** Nathan Turley
 * **Developer 🖥️:** Jesse Wanghan
+
+## 2026 Team!
+* **Project Manager 💼:** Andre Camerino
+* **Technical Lead 🧠 👨‍💻:** Evan Au
